@@ -1,0 +1,43 @@
+schema: spec-driven
+
+context: |
+  Masivo_MSG — massive printing system for taxpayer codes.
+  Stack: Node.js (Express/Fastify) backend, Next.js + shadcn frontend,
+  SQL Server (mssql, no ORM), @react-pdf/renderer, next-auth credentials+JWT.
+  Architecture: Clean Architecture (domain/application/infrastructure/presentation).
+  Language: TypeScript throughout. Paper formats: A4 and A5.
+
+strict_tdd: false
+
+testing:
+  test_runner: none
+  unit: false
+  integration: false
+  e2e: false
+  coverage: false
+  linter: none
+  type_checker: none
+  formatter: none
+
+rules:
+  proposal:
+    - Include rollback plan for risky changes
+  specs:
+    - Use Given/When/Then for scenarios
+    - Use RFC 2119 keywords (MUST, SHALL, SHOULD, MAY)
+  design:
+    - Include sequence diagrams for complex flows
+    - Document architecture decisions with rationale
+  tasks:
+    - Group by phase, use hierarchical numbering
+    - Keep tasks completable in one session
+  apply:
+    - Follow existing code patterns
+    tdd: false
+    test_command: ""
+  verify:
+    test_command: ""
+    build_command: ""
+    coverage_threshold: 0
+  archive:
+    - Warn before merging destructive deltas

@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 36% 97%;
+    --foreground: 147 18% 13%;
+    --card: 210 28% 99.2%;
+    --card-foreground: 147 18% 13%;
+    --popover: 210 28% 99.2%;
+    --popover-foreground: 147 18% 13%;
+    --primary: 141 38% 21%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 47 93% 51%;
+    --secondary-foreground: 44 100% 12%;
+    --muted: 209 35% 91%;
+    --muted-foreground: 210 16% 45%;
+    --accent: 206 68% 72%;
+    --accent-foreground: 218 12% 12%;
+    --destructive: 354 78% 61%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 155 18% 85%;
+    --input: 210 28% 96%;
+    --ring: 141 38% 28%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 147 18% 10%;
+    --foreground: 0 0% 100%;
+    --card: 148 45% 12%;
+    --card-foreground: 0 0% 100%;
+    --popover: 148 45% 12%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 210 20% 95%;
+    --primary-foreground: 147 18% 13%;
+    --secondary: 47 93% 51%;
+    --secondary-foreground: 44 100% 12%;
+    --muted: 148 45% 20%;
+    --muted-foreground: 0 0% 100%;
+    --accent: 206 68% 72%;
+    --accent-foreground: 218 12% 12%;
+    --destructive: 354 78% 61%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 148 45% 20%;
+    --input: 148 45% 20%;
+    --ring: 47 93% 51%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-image:
+      radial-gradient(circle at top left, rgba(45, 90, 39, 0.12), transparent 26%),
+      radial-gradient(circle at bottom right, rgba(234, 179, 8, 0.16), transparent 22%);
+    background-attachment: fixed;
+  }
+}

@@ -1,0 +1,29 @@
+node_modules
+dist
+.next
+*.tsbuildinfo
+
+# Compiled JS outputs
+packages/shared/src/**/*.js
+packages/shared/src/**/*.js.map
+packages/shared/src/**/*.d.ts
+packages/shared/src/**/*.d.ts.map
+
+# Next.js auto-generated
+next-env.d.ts
+
+# Environment
+.env
+.env.local
+**/.env
+
+# Test artifacts
+*.pdf
+test-*.ts
+
+# OS garbage
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
